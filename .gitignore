@@ -1,0 +1,63 @@
+# Node.js / npm / yarn dependencies (even if not using yet, good future-proof)
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+package-lock.json      # optional: ignore if you prefer yarn.lock only
+yarn.lock              # optional: ignore if you use npm only
+
+# Build / dist folders (if you add bundling/minification later)
+dist/
+build/
+out/
+
+# Editor / OS junk (very common on Windows, macOS, Linux)
+.DS_Store
+Thumbs.db
+ehthumbs.db
+*.swp
+*.swo
+*~
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Local environment / secrets (NEVER commit API keys, even test ones)
+.env
+.env.local
+.env.development
+.env.production
+
+# If you add tests or coverage later
+coverage/
+.nyc_output/
+
+# Browser / dev tools cache
+.cache/
+.web/
+.pnp/
+.pnp.js
+
+# Optional: ignore large assets if you add them locally (posters, favicons)
+# but keep small ones tracked
+# *.png
+# *.jpg
+# *.webp
+# /assets/large/
+
+# GitHub Pages specific (rarely needed, but harmless)
+.nojekyll     # only if you create it to disable Jekyll — usually track it
